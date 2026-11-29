@@ -1,0 +1,5 @@
+Model,Test Accuracy,Test Precision (macro),Test Recall (macro),Test F1 (macro),Test AUC (macro OvR),Train Accuracy,Train F1 (macro),F1 gap (train - test)
+Baseline (most frequent),0.42,0.14,0.333,0.197,0.5,0.422,0.198,0.001
+Logistic Regression,0.39,0.253,0.319,0.273,0.515,0.469,0.356,0.083
+KNN (k=5),0.39,0.355,0.339,0.326,0.493,0.592,0.528,0.202
+Random Forest,0.375,0.315,0.324,0.315,0.492,1.0,1.0,0.685

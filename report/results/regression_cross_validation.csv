@@ -1,0 +1,8 @@
+Feature set,Model,CV R2 mean,CV R2 std,CV RMSE mean,CV RMSE std,CV MAE mean
+Selected (1),Baseline (predict mean),-0.003,0.002,14.805,0.329,12.955
+Selected (1),Linear Regression,-0.004,0.005,14.806,0.312,12.948
+Selected (1),Random Forest,-0.008,0.009,14.84,0.336,12.931
+Selected (1),Gradient Boosting,-0.008,0.009,14.843,0.335,12.934
+All (8),Linear Regression,-0.053,0.032,15.165,0.493,13.087
+All (8),Random Forest,-0.152,0.071,15.863,0.684,13.63
+All (8),Gradient Boosting,-0.13,0.048,15.708,0.493,13.505

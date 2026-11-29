@@ -1,0 +1,6 @@
+,Before tuning,After tuning
+CV RMSE (train folds),15.863,14.83
+Test RMSE,13.879,12.93
+Test MAE,11.463,10.892
+Test R2,-0.168,-0.013
+Train R2,0.846,0.016

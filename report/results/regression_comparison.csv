@@ -1,0 +1,8 @@
+Feature set,Model,Test MAE,Test MSE,Test RMSE,Test R2,Train R2,R2 gap (train - test)
+Selected (1),Baseline (predict mean),10.883,166.68,12.91,-0.01,0.0,0.01
+Selected (1),Linear Regression,10.891,166.957,12.921,-0.012,0.001,0.013
+Selected (1),Random Forest,10.916,169.196,13.008,-0.026,0.003,0.029
+Selected (1),Gradient Boosting,10.915,169.05,13.002,-0.025,0.003,0.028
+All (8),Linear Regression,11.334,181.039,13.455,-0.097,0.029,0.126
+All (8),Random Forest,11.463,192.629,13.879,-0.168,0.846,1.014
+All (8),Gradient Boosting,11.18,180.679,13.442,-0.095,0.308,0.403
