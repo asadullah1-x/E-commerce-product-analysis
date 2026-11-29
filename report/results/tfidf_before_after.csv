@@ -1,0 +1,5 @@
+Task,Version,n input columns,CV score (train),Test RMSE,Test R2,Test F1 (macro),Test AUC (macro)
+Regression (Ridge),Tabular only,28,-0.0037,12.9123,-0.0107,,
+Classification (LogReg),Tabular only,28,0.3078,,,0.279,0.5098
+Regression (Ridge),Tabular + TF-IDF,1028,-0.0037,12.9122,-0.0107,,
+Classification (LogReg),Tabular + TF-IDF,1028,0.3048,,,0.2472,0.4823
