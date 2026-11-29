@@ -1,0 +1,25 @@
+======================================================================
+MODEL TRAINING LOG
+======================================================================
+Team Roll Numbers: 25L0014, 25L0040
+Training started (UTC): 2026-11-29T15:08:20.094834+00:00
+Training ended (UTC): 2026-11-29T15:11:01.846959+00:00
+Python 3.13.15 | scikit-learn 1.9.1 | pandas 3.1.1 | numpy 2.5.5
+Random seed: 14
+Input file: d:\AUR\FAST\SEM3\hassan_PAI\E-commerce-product-analysis\data\processed\books_with_missing.csv
+Input SHA-256: e80edacfdaa67c4d8ccab11ef0ffa7d7e3299115a2af7061909698080c5f5706
+Rows: 1000 | Train: 800 | Test: 200 | 80/20 split stratified on rating_class
+Missing values imputed: stock_count (median = 7.0), category (mode = 'Default')
+Rating classes: Low = 1-2 stars, Medium = 3, High = 4-5 | train counts: {'Low': 338, 'Medium': 162, 'High': 300}
+Regression features selected (1): ['star_rating'] (models also trained on all 8)
+Classification features (4): ['price', 'log_title_length', 'has_subtitle', 'category']
+Regression models: ['Baseline (predict mean)', 'Linear Regression', 'Random Forest', 'Gradient Boosting']
+Classification models: ['Baseline (most frequent)', 'Logistic Regression', 'KNN (k=5)', 'Random Forest']
+Best regression model: Linear Regression (selected features) | test MAE 10.891, RMSE 12.921, R2 -0.012
+Best classification model: KNN (k=5) | test accuracy 0.390, macro F1 0.326, macro AUC 0.493
+Tuned Random Forest regressor: {'model__max_depth': 3, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 50} | test RMSE 12.930, R2 -0.013
+Tuned KNN classifier: {'model__n_neighbors': 3, 'model__p': 1, 'model__weights': 'distance'} | test macro F1 0.308
+Tuned Random Forest classifier: {'model__max_depth': None, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 1} | test macro F1 0.315
+TF-IDF: vocabulary 1000 words, fitted on 800 training descriptions
+Result tables saved in: d:\AUR\FAST\SEM3\hassan_PAI\E-commerce-product-analysis\report\results
+======================================================================
