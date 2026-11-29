@@ -1,0 +1,7 @@
+Task,Feature set,n features,CV score
+Regression (CV R2),All features,8,-0.0526
+Regression (CV R2),Forward,1,-0.0036
+Regression (CV R2),Backward,1,-0.0036
+Classification (CV macro F1),All features,8,0.3078
+Classification (CV macro F1),Forward,2,0.3309
+Classification (CV macro F1),Backward,4,0.3333
